@@ -39,7 +39,7 @@ Report bugs and compatibility problems in the [Bengele2/addon-edits issue tracke
 
 - **Original AdiBags addon:** Adirelle and the [AdiAddons/AdiBags](https://github.com/AdiAddons/AdiBags) contributors.
 - **WoW 3.3.5 backport and its historical features:** Sattva, in [Sattva-108/AdiBags](https://github.com/Sattva-108/AdiBags).
-- **Hour of Twilight edition and HoT-specific maintenance:** bengel2, in [Bengele2/addon-edits](https://github.com/Bengele2/addon-edits).
+- **Hour of Twilight edition and HoT-specific maintenance:** bengel2
 - **Design inspiration:** Nargiddley's Baggins.
 - **Bundled libraries and localization:** Their respective authors and license notices are retained in `libs/` and the localization sources; please refer to those files for their individual credits.
 
