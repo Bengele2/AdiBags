@@ -12,7 +12,7 @@ This file summarizes Sattva's documented 3.3.5 backport history and the changes 
 - Made the New Items filter directly enableable in its options, clear glows when disabled, and avoid unnecessary resets and full filter redispatches when bags reopen.
 - Limited automatic junk classification to poor-quality items, routed items labeled Junk into Miscellaneous, retained user include/exclude lists, and removed redundant default overrides.
 - Enabled subclass sections by default for consumables, gems, glyphs, miscellaneous items, recipes, and trade goods; adjusted quest-filter ordering. Section widths now accommodate their header text.
-- Removed money-frame loading and bank-bag purchase prices for the HoT client.
+- Removed money-frame loading and bank-bag purchase prices for the HoT client; bank-slot purchase confirmations use a money-free popup.
 - Updated addon credits and metadata for this edition and removed Sattva-specific GitHub metadata from the TOC.
 
 ## Sattva 3.3.5 backport history
